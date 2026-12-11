@@ -1,3 +1,4 @@
+# Axis operations
 import numpy as np
 marks = np.array([
     [78,85,94,82],
